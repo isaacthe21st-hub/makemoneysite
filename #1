@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Money Online</title>
+    <style>
+        /* Basic Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background-color: #000; color: #fff; line-height: 1.6; }
+
+        /* Container */
+        .container { width: 90%; max-width: 1200px; margin: auto; padding: 50px 0; }
+
+        /* Hero Section */
+        .hero { text-align: center; padding: 100px 20px; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://source.unsplash.com/1600x900/?money') center/cover no-repeat; }
+        .hero h1 { font-size: 3em; margin-bottom: 20px; }
+        .hero p { font-size: 1.2em; margin-bottom: 40px; }
+        .hero a { background-color: #ff9900; color: #000; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .hero a:hover { background-color: #e68a00; }
+
+        /* Features Section */
+        .features { display: flex; flex-wrap: wrap; justify-content: space-around; text-align: center; margin: 50px 0; }
+        .feature { flex: 1 1 250px; margin: 20px; padding: 20px; background-color: #111; border-radius: 10px; transition: transform 0.3s; }
+        .feature:hover { transform: scale(1.05); }
+        .feature h2 { margin-bottom: 15px; color: #ff9900; }
+        .feature p { font-size: 1em; }
+
+        /* Call-to-Action Section */
+        .cta { text-align: center; padding: 80px 20px; background-color: #111; }
+        .cta h2 { font-size: 2.5em; margin-bottom: 20px; }
+        .cta a { background-color: #ff9900; color: #000; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .cta a:hover { background-color: #e68a00; }
+
+        /* Footer */
+        footer { text-align: center; padding: 40px 20px; background-color: #000; color: #aaa; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Start Making Money Online Today</h1>
+        <p>Discover the easiest ways to earn from home with our proven methods. Get started in minutes!</p>
+        <a href="#cta">Get Started</a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container features">
+        <div class="feature">
+            <h2>Affiliate Marketing</h2>
+            <p>Promote products and earn commissions for every sale you generate. No inventory required!</p>
+        </div>
+        <div class="feature">
+            <h2>Digital Products</h2>
+            <p>Create and sell eBooks, courses, or templates to generate passive income effortlessly.</p>
+        </div>
+        <div class="feature">
+            <h2>Freelancing</h2>
+            <p>Offer your skills online and get paid for your expertise in writing, design, programming, and more.</p>
+        </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section id="cta" class="cta">
+        <h2>Ready to Start Earning?</h2>
+        <a href="#">Sign Up Now</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Make Money Online. All rights reserved.
+    </footer>
+
+</body>
+</html>
